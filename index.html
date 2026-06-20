@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Star Collector</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="//cdn.jsdelivr.net/npm/phaser@3.11.0/dist/phaser.js"></script>
+
+    <style>
+        body{
+            margin:0;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            background:#111;
+        }
+
+        canvas{
+            border:3px solid white;
+        }
+
+        @font-face {
+          font-family: 'GameFont';
+          src: url('fonts/small_bold_pixel-7.ttf');
+        }
+
+        .fontPreload {
+          font-family: 'GameFont';
+          position: absolute;
+          left: -1000px;
+          visibility: hidden;
+        }
+    </style>
+</head>
+<body>
+
+  <div class="fontPreload">.</div>
+
+  <script src="game.js"></script>
+
+</body>
+</html>
